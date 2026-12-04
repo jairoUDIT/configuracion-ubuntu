@@ -7,4 +7,4 @@ echo "Porque OCT 31 = DEC 25"
 echo -e "\033[0;33m"
 echo "¿Cuál es el animal más antiguo?"
 echo "La cebra, porque está en blanco y negro."
-
+echo -e "\033[0m" # Reset color
