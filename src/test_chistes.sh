@@ -1,0 +1,10 @@
+#!/bin/bash
+
+## ejemplo de chistes en bash
+echo -e "\033[0;32m"
+echo "¿Por qué los programadores confunden Halloween con Navidad?"
+echo "Porque OCT 31 = DEC 25"
+echo -e "\033[0;33m"
+echo "¿Cuál es el animal más antiguo?"
+echo "La cebra, porque está en blanco y negro."
+
