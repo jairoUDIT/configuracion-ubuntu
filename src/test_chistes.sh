@@ -8,3 +8,8 @@ echo -e "\033[0;33m"
 echo "¿Cuál es el animal más antiguo?"
 echo "La cebra, porque está en blanco y negro."
 echo -e "\033[0m" # Reset color
+
+echo -e "\033[0;34m"
+echo "¿Qué le dice un bit a otro?"
+echo "Hola, ¿cómo estás?"
+echo -e "\033[0m" # Reset color
