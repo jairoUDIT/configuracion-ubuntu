@@ -12,3 +12,8 @@ echo -e "\033[0m" # Reset color
 echo -e "\033[0;32m"
 echo "¿Qué hace un programador cuando se tropieza?"
 echo "¡Reinicia!"
+
+echo -e "\033[0;31m"
+echo "¿Qué le dice un bit a otro?"
+echo "Hola, ¿cómo estás?"
+echo -e "\033[0m" # Reset color
