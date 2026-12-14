@@ -11,3 +11,7 @@ echo -e "${GREEN}Este texto es verde${NC}"
 echo -e "${YELLOW}Este texto es amarillo${NC}"
 echo -e "${RED}Este texto es rojo${NC}"
 echo -e "${BLUE}Este texto es azul${NC}"
+
+echo -e "${GREEN}Este texto es verde${NC}"
+echo -e "${YELLOW}Este texto es amarillo${NC}"
+echo -e "${RED}Este texto es rojo${NC}"
